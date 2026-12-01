@@ -69,7 +69,12 @@ export interface HackathonMilestone {
   associatedTaskId?: string;
 }
 
-export type ProblemStatementStatus = 'Not Announced' | 'To Be Announced Today' | 'Selected' | 'To Be Announced on Event Day';
+export type ProblemStatementStatus =
+  | 'Not Announced'
+  | 'To Be Announced Today'
+  | 'Announced, To Be Selected'
+  | 'Selected'
+  | 'To Be Announced on Event Day';
 
 export interface Hackathon {
   id: string;

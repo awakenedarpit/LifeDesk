@@ -13,6 +13,7 @@ import { HackathonBanner } from '../components/HackathonBanner';
 const PROBLEM_STATEMENT_OPTIONS: ProblemStatementStatus[] = [
   'Not Announced',
   'To Be Announced Today',
+  'Announced, To Be Selected',
   'Selected',
   'To Be Announced on Event Day',
 ];
