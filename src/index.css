@@ -53,8 +53,13 @@
   --color-background: var(--color-background);
   --color-on-background: var(--color-on-background);
   --color-surface-variant: var(--color-surface-variant);
-  --font-sans: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --shadow-level-1: 0 1px 3px 0 rgba(15, 23, 42, 0.03), 0 1px 2px -1px rgba(15, 23, 42, 0.02);
+  --shadow-level-2: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.03);
+  --shadow-level-3: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.03);
+  --shadow-level-4: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
   --spacing-space-xs: 4px;
   --spacing-space-sm: 8px;
   --spacing-space-md: 16px;
@@ -63,109 +68,109 @@
 }
 
 :root {
-  --color-surface: #F4FAF6;
-  --color-surface-dim: #E3F2EA;
+  --color-surface: #FBFBFA;
+  --color-surface-dim: #F2DFD6;
   --color-surface-bright: #FFFFFF;
   --color-sidebar: #FFFFFF;
   --color-surface-container-lowest: #FFFFFF;
-  --color-surface-container-low: #EBF7F0;
-  --color-surface-container: #DDF5E9;
-  --color-surface-container-high: #CBEBD9;
-  --color-surface-container-highest: #B6E1CA;
-  --color-on-surface: #173C30;
-  --color-on-surface-variant: #46695D;
-  --color-inverse-surface: #14221E;
-  --color-inverse-on-surface: #E5F7EF;
-  --color-outline: #79A091;
-  --color-outline-variant: #D0E6DA;
-  --color-surface-tint: #239B70;
-  --color-primary: #55CDA0;
-  --color-on-primary: #0E3226;
-  --color-primary-container: #239B70;
+  --color-surface-container-low: #F8F9FA;
+  --color-surface-container: #F5ECE6;
+  --color-surface-container-high: #EADAD0;
+  --color-surface-container-highest: #E2CFC3;
+  --color-on-surface: #0F172A;
+  --color-on-surface-variant: #475569;
+  --color-inverse-surface: #231914;
+  --color-inverse-on-surface: #FFEDE5;
+  --color-outline: #897367;
+  --color-outline-variant: #E2E8F0;
+  --color-surface-tint: #BB5D18;
+  --color-primary: #BB5D18;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #9E4D12;
   --color-on-primary-container: #FFFFFF;
-  --color-primary-ink: #187A56;
-  --color-primary-deep: #239B70;
-  --color-inverse-primary: #72DDB0;
-  --color-secondary: #239B70;
+  --color-primary-ink: #964400;
+  --color-primary-deep: #BB5D18;
+  --color-inverse-primary: #FFB68C;
+  --color-secondary: #835337;
   --color-on-secondary: #FFFFFF;
-  --color-secondary-container: #DDF5E9;
-  --color-on-secondary-container: #173C30;
-  --color-tertiary: #2C7A7B;
+  --color-secondary-container: #F5ECE6;
+  --color-on-secondary-container: #753400;
+  --color-tertiary: #006682;
   --color-on-tertiary: #FFFFFF;
-  --color-tertiary-container: #DCF2F0;
-  --color-on-tertiary-container: #1B5758;
-  --color-error: #C83E3B;
+  --color-tertiary-container: #E6F5FA;
+  --color-on-tertiary-container: #004D63;
+  --color-error: #E11D48;
   --color-on-error: #FFFFFF;
-  --color-error-container: #FDECEC;
-  --color-on-error-container: #9B2321;
-  --color-primary-fixed: #DDF5E9;
-  --color-primary-fixed-dim: #A7E8C9;
-  --color-on-primary-fixed: #173C30;
-  --color-on-primary-fixed-variant: #187A56;
-  --color-secondary-fixed: #E5F6EE;
-  --color-secondary-fixed-dim: #C4EBD8;
-  --color-on-secondary-fixed: #173C30;
-  --color-on-secondary-fixed-variant: #255645;
-  --color-tertiary-fixed: #DCF2F0;
-  --color-tertiary-fixed-dim: #B5E0DC;
-  --color-on-tertiary-fixed: #134243;
-  --color-on-tertiary-fixed-variant: #1B5758;
-  --color-background: #F4FAF6;
-  --color-on-background: #173C30;
-  --color-surface-variant: #DDF5E9;
+  --color-error-container: #FFF1F2;
+  --color-on-error-container: #93000A;
+  --color-primary-fixed: #F5ECE6;
+  --color-primary-fixed-dim: #FFDBC9;
+  --color-on-primary-fixed: #321200;
+  --color-on-primary-fixed-variant: #964400;
+  --color-secondary-fixed: #F5ECE6;
+  --color-secondary-fixed-dim: #F8B996;
+  --color-on-secondary-fixed: #331200;
+  --color-on-secondary-fixed-variant: #673C22;
+  --color-tertiary-fixed: #E6F5FA;
+  --color-tertiary-fixed-dim: #BBE9FF;
+  --color-on-tertiary-fixed: #001F29;
+  --color-on-tertiary-fixed-variant: #006682;
+  --color-background: #FBFBFA;
+  --color-on-background: #0F172A;
+  --color-surface-variant: #F5ECE6;
 }
 
 html.dark {
-  --color-surface: #101B19;
-  --color-surface-dim: #0C1513;
-  --color-surface-bright: #1B2B26;
-  --color-sidebar: #14221E;
-  --color-surface-container-lowest: #1B2B26;
-  --color-surface-container-low: #162420;
-  --color-surface-container: #24372F;
-  --color-surface-container-high: #2A4037;
-  --color-surface-container-highest: #324C41;
-  --color-on-surface: #E5F7EF;
-  --color-on-surface-variant: #A1B9AE;
-  --color-inverse-surface: #E5F7EF;
-  --color-inverse-on-surface: #101B19;
-  --color-outline: #527063;
-  --color-outline-variant: #30463B;
-  --color-surface-tint: #72DDB0;
-  --color-primary: #72DDB0;
-  --color-on-primary: #0F231E;
-  --color-primary-container: #55CDA0;
-  --color-on-primary-container: #0E231D;
-  --color-primary-ink: #72DDB0;
-  --color-primary-deep: #A7E8C9;
-  --color-inverse-primary: #239B70;
-  --color-secondary: #A7E8C9;
-  --color-on-secondary: #101B19;
-  --color-secondary-container: #24372F;
-  --color-on-secondary-container: #A7E8C9;
-  --color-tertiary: #6CC5C3;
-  --color-on-tertiary: #0D2626;
-  --color-tertiary-container: #1D3534;
-  --color-on-tertiary-container: #9CE0DE;
-  --color-error: #F28B82;
-  --color-on-error: #3B0907;
-  --color-error-container: #491D1B;
-  --color-on-error-container: #FFDAD6;
-  --color-primary-fixed: #24372F;
-  --color-primary-fixed-dim: #304A40;
-  --color-on-primary-fixed: #E5F7EF;
-  --color-on-primary-fixed-variant: #A7E8C9;
-  --color-secondary-fixed: #1F312A;
-  --color-secondary-fixed-dim: #2D453C;
-  --color-on-secondary-fixed: #E5F7EF;
-  --color-on-secondary-fixed-variant: #A7E8C9;
-  --color-tertiary-fixed: #1D3534;
-  --color-tertiary-fixed-dim: #284A49;
-  --color-on-tertiary-fixed: #DDF6F5;
-  --color-on-tertiary-fixed-variant: #9CE0DE;
-  --color-background: #101B19;
-  --color-on-background: #E5F7EF;
-  --color-surface-variant: #24372F;
+  --color-surface: #161210;
+  --color-surface-dim: #100D0B;
+  --color-surface-bright: #241D19;
+  --color-sidebar: #1B1613;
+  --color-surface-container-lowest: #1F1916;
+  --color-surface-container-low: #241D19;
+  --color-surface-container: #2C231E;
+  --color-surface-container-high: #352A24;
+  --color-surface-container-highest: #40322B;
+  --color-on-surface: #F5ECE6;
+  --color-on-surface-variant: #C7B3A8;
+  --color-inverse-surface: #F5ECE6;
+  --color-inverse-on-surface: #161210;
+  --color-outline: #6E5B51;
+  --color-outline-variant: #382D27;
+  --color-surface-tint: #FFB68C;
+  --color-primary: #FFB68C;
+  --color-on-primary: #321200;
+  --color-primary-container: #D97736;
+  --color-on-primary-container: #1F0B00;
+  --color-primary-ink: #FFB68C;
+  --color-primary-deep: #FFDBC9;
+  --color-inverse-primary: #964400;
+  --color-secondary: #F8B996;
+  --color-on-secondary: #2B1407;
+  --color-secondary-container: #35261D;
+  --color-on-secondary-container: #FFDBC9;
+  --color-tertiary: #5FD4FF;
+  --color-on-tertiary: #002836;
+  --color-tertiary-container: #0E3240;
+  --color-on-tertiary-container: #BBE9FF;
+  --color-error: #FB7185;
+  --color-on-error: #3F0616;
+  --color-error-container: #4C1120;
+  --color-on-error-container: #FFE4E6;
+  --color-primary-fixed: #332117;
+  --color-primary-fixed-dim: #4A2E20;
+  --color-on-primary-fixed: #FFEDE5;
+  --color-on-primary-fixed-variant: #FFB68C;
+  --color-secondary-fixed: #2C201A;
+  --color-secondary-fixed-dim: #3F2D24;
+  --color-on-secondary-fixed: #FFEDE5;
+  --color-on-secondary-fixed-variant: #F8B996;
+  --color-tertiary-fixed: #0E2E3B;
+  --color-tertiary-fixed-dim: #164254;
+  --color-on-tertiary-fixed: #E6F5FA;
+  --color-on-tertiary-fixed-variant: #5FD4FF;
+  --color-background: #161210;
+  --color-on-background: #F5ECE6;
+  --color-surface-variant: #2C231E;
 }
 
 @layer base {
@@ -173,13 +178,23 @@ html.dark {
     width: 100%;
     margin: 0;
     padding: 0;
-    font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
+    font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
   }
   body {
     overscroll-behavior: none;
     background-color: var(--color-surface);
     color: var(--color-on-surface);
     -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
+  }
+  input:not([type='checkbox']):not([type='radio']):not([type='range']):focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 16%, transparent);
   }
   .pb-safe {
     padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -221,25 +236,25 @@ html.dark {
   }
 }
 
-/* Typography system */
+/* Typography system: Plus Jakarta Sans for display/headings, Inter for body/UI/metrics */
 .font-display-lg {
   font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 40px;
-  line-height: 48px;
+  font-size: 48px;
+  line-height: 56px;
   letter-spacing: -0.025em;
   font-weight: 700;
 }
 .font-display-lg-mobile {
   font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 30px;
-  line-height: 38px;
+  font-size: 32px;
+  line-height: 40px;
   letter-spacing: -0.02em;
   font-weight: 700;
 }
 .font-headline-lg {
   font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 28px;
-  line-height: 36px;
+  font-size: 32px;
+  line-height: 40px;
   letter-spacing: -0.02em;
   font-weight: 700;
 }
@@ -252,8 +267,8 @@ html.dark {
 }
 .font-headline-md {
   font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 20px;
-  line-height: 28px;
+  font-size: 22px;
+  line-height: 30px;
   letter-spacing: -0.015em;
   font-weight: 600;
 }
@@ -261,42 +276,42 @@ html.dark {
   font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
   font-size: 16px;
   line-height: 24px;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.005em;
   font-weight: 600;
 }
 .font-body-lg {
-  font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 16px;
-  line-height: 24px;
+  font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 28px;
   letter-spacing: -0.005em;
   font-weight: 400;
 }
 .font-body-md {
-  font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0em;
+  font-weight: 400;
+}
+.font-body-sm {
+  font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
   font-size: 14px;
   line-height: 20px;
   letter-spacing: 0em;
   font-weight: 400;
 }
-.font-body-sm {
-  font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 13px;
-  line-height: 18px;
-  letter-spacing: 0em;
-  font-weight: 400;
-}
 .font-label-md {
-  font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 13px;
-  line-height: 18px;
-  letter-spacing: 0.01em;
-  font-weight: 600;
+  font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0em;
+  font-weight: 500;
 }
 .font-label-xs {
-  font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
-  font-size: 11px;
-  line-height: 14px;
-  letter-spacing: 0.04em;
+  font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.025em;
   font-weight: 600;
 }
 .font-currency-stat {
@@ -321,9 +336,9 @@ html.dark {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(35, 155, 112, 0.25);
+  background: rgba(187, 93, 24, 0.25);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(35, 155, 112, 0.45);
+  background: rgba(187, 93, 24, 0.45);
 }

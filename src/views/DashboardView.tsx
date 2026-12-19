@@ -145,7 +145,7 @@ export const DashboardView: React.FC = () => {
       <section className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3.5">
         <div
           onClick={() => setActiveTab('tasks')}
-          className="min-w-0 bg-surface-container-lowest rounded-2xl p-3.5 sm:p-4 shadow-xs border border-outline-variant flex flex-col justify-between cursor-pointer hover:border-primary-deep transition-all group"
+          className="min-w-0 bg-surface-container-lowest rounded-2xl p-4 sm:p-5 shadow-[var(--shadow-level-1)] border border-outline-variant flex flex-col justify-between cursor-pointer hover:shadow-[var(--shadow-level-2)] hover:border-primary/40 transition-all group"
         >
           <div className="flex items-center justify-between gap-1.5 mb-2 min-w-0">
             <span className="w-8 h-8 rounded-xl bg-surface-container text-primary-ink flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -176,7 +176,7 @@ export const DashboardView: React.FC = () => {
 
         <div
           onClick={() => setActiveTab('calendar')}
-          className="min-w-0 bg-surface-container-lowest rounded-2xl p-3.5 sm:p-4 shadow-xs border border-outline-variant flex flex-col justify-between cursor-pointer hover:border-primary-deep transition-all group"
+          className="min-w-0 bg-surface-container-lowest rounded-2xl p-4 sm:p-5 shadow-[var(--shadow-level-1)] border border-outline-variant flex flex-col justify-between cursor-pointer hover:shadow-[var(--shadow-level-2)] hover:border-primary/40 transition-all group"
         >
           <div className="flex items-center justify-between gap-1.5 mb-2 min-w-0">
             <span className="w-8 h-8 rounded-xl bg-surface-container text-primary-ink flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -201,7 +201,7 @@ export const DashboardView: React.FC = () => {
 
         <div
           onClick={() => setActiveTab('hackathons')}
-          className="min-w-0 bg-surface-container-lowest rounded-2xl p-3.5 sm:p-4 shadow-xs border border-outline-variant flex flex-col justify-between cursor-pointer hover:border-primary-deep transition-all group"
+          className="min-w-0 bg-surface-container-lowest rounded-2xl p-4 sm:p-5 shadow-[var(--shadow-level-1)] border border-outline-variant flex flex-col justify-between cursor-pointer hover:shadow-[var(--shadow-level-2)] hover:border-primary/40 transition-all group"
         >
           <div className="flex items-center justify-between gap-1.5 mb-2 min-w-0">
             <span className="w-8 h-8 rounded-xl bg-surface-container text-primary-ink flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -225,7 +225,7 @@ export const DashboardView: React.FC = () => {
 
         <div
           onClick={() => setActiveTab('money')}
-          className="min-w-0 bg-surface-container-lowest rounded-2xl p-3.5 sm:p-4 shadow-xs border border-outline-variant flex flex-col justify-between cursor-pointer hover:border-primary-deep transition-all group"
+          className="min-w-0 bg-surface-container-lowest rounded-2xl p-4 sm:p-5 shadow-[var(--shadow-level-1)] border border-outline-variant flex flex-col justify-between cursor-pointer hover:shadow-[var(--shadow-level-2)] hover:border-primary/40 transition-all group"
         >
           <div className="flex items-center justify-between gap-1.5 mb-2 min-w-0">
             <span className="w-8 h-8 rounded-xl bg-surface-container text-primary-ink flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">

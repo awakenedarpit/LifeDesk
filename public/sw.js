@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lifedesk-v3';
+const CACHE_NAME = 'lifedesk-v4';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -8,11 +8,11 @@ const APP_SHELL = [
   '/lifedesk-pwa-192.png',
   '/lifedesk-pwa-512.png',
   '/lifedesk-pwa-maskable-512.png',
-  '/assets/lifedesk-logo.png',
-  '/assets/lifedesk-logo-dark.png',
-  '/assets/lifedesk-mark.png',
   '/fonts/material-symbols-outlined.woff2'
 ];
+
+const isStaticMediaAsset = (pathname) =>
+  /\.(?:woff2?|png|jpg|jpeg|webp|svg|ico)$/i.test(pathname);
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -40,13 +40,19 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // Never cache Vite dev module requests or API routes
+  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/src/') || url.pathname.startsWith('/@')) {
+    return;
+  }
 
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: 'no-store' })
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
+          }
           return response;
         })
         .catch(() => caches.match('/index.html'))
@@ -54,9 +60,25 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Network-first for CSS, JS, and manifest so design updates take effect immediately
+  if (!isStaticMediaAsset(url.pathname)) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(request).then((cached) => cached || fetch(request).then((response) => {
-      if (response.ok && url.pathname.startsWith('/')) {
+      if (response.ok) {
         const copy = response.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
       }

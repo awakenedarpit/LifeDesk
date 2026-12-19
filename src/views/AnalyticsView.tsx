@@ -236,17 +236,17 @@ export const AnalyticsView: React.FC = () => {
         {/* Multi-Segment Stacked Progress Bar (3 distinct readable shades across Light & Dark) */}
         <div className="h-4 rounded-full bg-surface-container-low border border-outline-variant overflow-hidden flex w-full gap-0.5">
           <div
-            className="h-full bg-[#55CDA0] dark:bg-[#72DDB0] transition-all duration-300"
+            className="h-full bg-[#BB5D18] dark:bg-[#FFB68C] transition-all duration-300"
             style={{ width: `${upiPercent}%` }}
             title={`UPI: ${upiPercent}%`}
           />
           <div
-            className="h-full bg-[#239B70] dark:bg-[#2E8F6B] transition-all duration-300"
+            className="h-full bg-[#9F6B4D] dark:bg-[#C99573] transition-all duration-300"
             style={{ width: `${cashPercent}%` }}
             title={`Cash: ${cashPercent}%`}
           />
           <div
-            className="h-full bg-[#326E86] dark:bg-[#6CB4D6] transition-all duration-300"
+            className="h-full bg-[#009FC8] dark:bg-[#5FD4FF] transition-all duration-300"
             style={{ width: `${cardPercent}%` }}
             title={`Card: ${cardPercent}%`}
           />
@@ -256,7 +256,7 @@ export const AnalyticsView: React.FC = () => {
         <div className="grid grid-cols-3 gap-2 pt-1 text-center">
           <div className="p-2.5 rounded-xl bg-surface-container-low border border-outline-variant flex flex-col items-center">
             <div className="flex items-center gap-1.5 mb-1">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#55CDA0] dark:bg-[#72DDB0]" />
+              <span className="w-2.5 h-2.5 rounded-full bg-[#BB5D18] dark:bg-[#FFB68C]" />
               <span className="text-xs font-bold text-on-surface tabular-nums">UPI ({upiPercent}%)</span>
             </div>
             <span className="text-xs font-bold text-on-surface-variant tabular-nums">{formatRupee(upiExpenses)}</span>
@@ -264,7 +264,7 @@ export const AnalyticsView: React.FC = () => {
 
           <div className="p-2.5 rounded-xl bg-surface-container-low border border-outline-variant flex flex-col items-center">
             <div className="flex items-center gap-1.5 mb-1">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#239B70] dark:bg-[#2E8F6B]" />
+              <span className="w-2.5 h-2.5 rounded-full bg-[#9F6B4D] dark:bg-[#C99573]" />
               <span className="text-xs font-bold text-on-surface tabular-nums">Cash ({cashPercent}%)</span>
             </div>
             <span className="text-xs font-bold text-on-surface-variant tabular-nums">{formatRupee(cashExpenses)}</span>
@@ -272,7 +272,7 @@ export const AnalyticsView: React.FC = () => {
 
           <div className="p-2.5 rounded-xl bg-surface-container-low border border-outline-variant flex flex-col items-center">
             <div className="flex items-center gap-1.5 mb-1">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#326E86] dark:bg-[#6CB4D6]" />
+              <span className="w-2.5 h-2.5 rounded-full bg-[#009FC8] dark:bg-[#5FD4FF]" />
               <span className="text-xs font-bold text-on-surface tabular-nums">Card ({cardPercent}%)</span>
             </div>
             <span className="text-xs font-bold text-on-surface-variant tabular-nums">{formatRupee(cardExpenses)}</span>

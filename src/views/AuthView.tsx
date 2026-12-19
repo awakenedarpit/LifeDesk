@@ -243,7 +243,7 @@ export const AuthView: React.FC = () => {
       {/* Main Content */}
       <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 flex items-center justify-center">
         <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-          {/* Left Mint Value Column (Desktop) */}
+          {/* Left Value Column (Desktop) */}
           <section className="hidden lg:flex lg:col-span-6 flex-col gap-6 p-8 rounded-3xl bg-surface-container border border-outline-variant">
             <div className="flex flex-col gap-3">
               <span className="inline-flex w-fit items-center gap-2 px-3 py-1 rounded-lg bg-surface-container-lowest border border-outline-variant text-xs font-semibold text-primary-ink">
@@ -254,7 +254,7 @@ export const AuthView: React.FC = () => {
                 Your Life, Organized.
               </h1>
               <p className="font-body-lg text-on-surface-variant leading-relaxed">
-                Keep coursework deadlines, hackathon sprints, technical learning notes, and student finances in one calm, mint-clear workspace.
+                Keep coursework deadlines, hackathon sprints, technical learning notes, and student finances in one calm, focused workspace.
               </p>
             </div>
 

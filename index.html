@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="google-site-verification" content="mV-nR3_Q-EEzO_gHMgQUf9y2z7Vzy8YSkzQuJGB_1UU" />
     <title>LifeDesk - Student Command Center</title>
-    <meta id="theme-color-meta" name="theme-color" content="#F4FAF6" />
+    <meta id="theme-color-meta" name="theme-color" content="#FBFBFA" />
     <meta name="description" content="Your Life, Organized. Premium personal student command-center for tasks, deadlines, calendar, hackathons, and multi-source finances." />
     <meta property="og:site_name" content="LifeDesk" />
     <meta property="og:title" content="LifeDesk - Student Command Center" />
@@ -55,7 +55,7 @@
           }
           var meta = document.getElementById('theme-color-meta');
           if (meta) {
-            meta.setAttribute('content', isDark ? '#101B19' : '#F4FAF6');
+            meta.setAttribute('content', isDark ? '#161210' : '#FBFBFA');
           }
         } catch (e) {}
       })();
@@ -63,7 +63,7 @@
     <link rel="preload" href="/fonts/material-symbols-outlined.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <style>
       @font-face {
         font-family: 'Material Symbols Outlined';
@@ -80,16 +80,24 @@
         descent-override: 25%;
         line-gap-override: 0%;
       }
+      @font-face {
+        font-family: 'Inter Fallback';
+        src: local('Arial'), local('Helvetica Neue'), local('DejaVu Sans');
+        size-adjust: 107%;
+        ascent-override: 90%;
+        descent-override: 22%;
+        line-gap-override: 0%;
+      }
       html, body {
         margin: 0;
         padding: 0;
-        background-color: #F4FAF6;
-        color: #173C30;
-        font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, -apple-system, sans-serif;
+        background-color: #FBFBFA;
+        color: #0F172A;
+        font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
       }
       html.dark, html.dark body {
-        background-color: #101B19;
-        color: #E5F7EF;
+        background-color: #161210;
+        color: #F5ECE6;
       }
     </style>
   </head>

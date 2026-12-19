@@ -16,7 +16,7 @@ export const BottomNav: React.FC = () => {
   ];
 
   return (
-    <nav className="md:hidden fixed bottom-0 w-full z-40 pb-safe bg-surface-container-lowest/95 backdrop-blur-xl border-t border-outline-variant shadow-[0_-2px_12px_rgba(23,60,48,0.06)]">
+    <nav className="md:hidden fixed bottom-0 w-full z-40 pb-safe bg-surface-container-lowest/95 backdrop-blur-xl border-t border-outline-variant shadow-[0_-2px_12px_rgba(15,23,42,0.06)]">
       <div className="flex justify-around items-center h-16 px-1">
         {navItems.map((item) => {
           const isActive = activeTab === item.id;

@@ -23,7 +23,7 @@ export const Sidebar: React.FC = () => {
   const formatRupee = (val: number) => `₹${val.toLocaleString('en-IN')}`;
 
   return (
-    <aside className="hidden md:flex flex-col w-60 lg:w-64 flex-shrink-0 h-screen sticky top-0 bg-sidebar border-r border-outline-variant z-40 select-none overflow-y-auto">
+    <aside className="hidden md:flex flex-col w-60 lg:w-[280px] flex-shrink-0 h-screen sticky top-0 bg-sidebar border-r border-outline-variant z-40 select-none overflow-y-auto">
       {/* Brand Bar */}
       <div className="px-4 lg:px-5 h-16 border-b border-outline-variant flex items-center justify-between gap-2">
         <button
@@ -52,7 +52,7 @@ export const Sidebar: React.FC = () => {
       <div className="p-3 border-b border-outline-variant flex gap-1.5">
         <button
           onClick={() => openModal('expense')}
-          className="flex-1 h-9 rounded-xl bg-primary text-on-primary text-[11px] font-bold flex items-center justify-center gap-1 shadow-xs hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all whitespace-nowrap"
+          className="flex-1 h-9 rounded-[10px] bg-primary text-on-primary text-[11px] font-bold flex items-center justify-center gap-1 shadow-[var(--shadow-level-1)] hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all whitespace-nowrap"
           type="button"
         >
           <span className="material-symbols-outlined text-[15px]">add_circle</span>
@@ -60,7 +60,7 @@ export const Sidebar: React.FC = () => {
         </button>
         <button
           onClick={() => openModal('task')}
-          className="flex-1 h-9 rounded-xl bg-surface-container-low border border-outline-variant text-on-surface text-[11px] font-bold flex items-center justify-center gap-1 hover:bg-surface-container active:scale-95 transition-all whitespace-nowrap"
+          className="flex-1 h-9 rounded-[10px] bg-surface-container-low border border-outline-variant text-on-surface text-[11px] font-bold flex items-center justify-center gap-1 hover:bg-surface-container active:scale-95 transition-all whitespace-nowrap"
           type="button"
         >
           <span className="material-symbols-outlined text-[15px]">add_task</span>
@@ -76,9 +76,9 @@ export const Sidebar: React.FC = () => {
             <button
               key={item.id}
               onClick={() => setActiveTab(item.id)}
-              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-semibold transition-all group ${
+              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-[10px] text-xs font-semibold transition-all group ${
                 isActive
-                  ? 'bg-primary text-on-primary shadow-xs font-bold'
+                  ? 'bg-primary text-on-primary shadow-[var(--shadow-level-1)] font-bold'
                   : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low'
               }`}
               type="button"

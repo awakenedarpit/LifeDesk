@@ -257,7 +257,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
       }
       const meta = document.getElementById('theme-color-meta');
       if (meta) {
-        meta.setAttribute('content', isDark ? '#101B19' : '#F4FAF6');
+        meta.setAttribute('content', isDark ? '#161210' : '#FBFBFA');
       }
     };
 

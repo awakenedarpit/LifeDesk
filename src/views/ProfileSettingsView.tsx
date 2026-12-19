@@ -394,8 +394,8 @@ export const ProfileSettingsView: React.FC = () => {
         )}
       </div>
 
-      {/* Appearance & Mint Theme Preference */}
-      <div className="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      {/* Appearance & Theme Preference */}
+      <div className="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant shadow-[var(--shadow-level-1)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3 min-w-0">
           <span className="w-9 h-9 rounded-xl bg-primary-fixed text-primary-ink flex items-center justify-center flex-shrink-0">
             <span className="material-symbols-outlined text-[20px]">palette</span>
@@ -405,7 +405,7 @@ export const ProfileSettingsView: React.FC = () => {
               Appearance &amp; Theme
             </h3>
             <p className="text-xs text-on-surface-variant">
-              Switch between Mint Light, Mint Dark, or automatically match your device theme.
+              Switch between Light, Dark, or automatically match your device theme.
             </p>
           </div>
         </div>

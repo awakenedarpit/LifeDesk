@@ -14,7 +14,7 @@ export const Header: React.FC = () => {
   const totalAlerts = urgentItems.length + dueSoonDeadlines.length;
 
   return (
-    <header className="fixed md:sticky top-0 w-full z-40 bg-surface-container-lowest/95 backdrop-blur-xl border-b border-outline-variant shadow-[0_1px_8px_rgba(23,60,48,0.04)]">
+    <header className="fixed md:sticky top-0 w-full z-40 bg-surface-container-lowest/95 backdrop-blur-xl border-b border-outline-variant shadow-[var(--shadow-level-1)]">
       <div className="w-full px-3 sm:px-6 lg:px-8 h-14 md:h-16 flex items-center justify-between gap-2 sm:gap-4">
         {/* Mobile: Official Reference Logo (Desktop logo is in Sidebar) */}
         <button

@@ -156,20 +156,20 @@ const OAUTH_CALLBACK_HTML = `<!doctype html>
         display: flex;
         align-items: center;
         justify-content: center;
-        background: #F4FAF6;
-        color: #173C30;
+        background: #FBFBFA;
+        color: #0F172A;
         font-family: system-ui, -apple-system, sans-serif;
         padding: 24px;
         text-align: center;
       }
       .card {
         background: #FFFFFF;
-        border: 1px solid #D0E6DA;
+        border: 1px solid #E2E8F0;
         border-radius: 16px;
         padding: 24px 28px;
         max-width: 360px;
       }
-      p { margin: 8px 0 0; font-size: 14px; color: #46695D; }
+      p { margin: 8px 0 0; font-size: 14px; color: #475569; }
     </style>
   </head>
   <body>
